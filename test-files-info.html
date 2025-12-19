@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Excel Files</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .container {
+            background: white;
+            color: #333;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .file-info {
+            background: #f3f4f6;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .file-name {
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .instructions {
+            background: #fef3c7;
+            border: 2px solid #f59e0b;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .instructions h3 {
+            margin-top: 0;
+            color: #92400e;
+        }
+
+        .step {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .success {
+            background: #d1fae5;
+            border-left: 4px solid #10b981;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🎉 Test Excel Files Ready!</h1>
+        <p>Three Excel files have been generated with random factory data for testing.</p>
+
+        <div class="success">
+            <strong>✅ Successfully Created:</strong>
+            <ul>
+                <li>75 total factories</li>
+                <li>8 different industries</li>
+                <li>10 different cities</li>
+                <li>Realistic capacity ranges (100-1600)</li>
+                <li>Mixed price levels (low/medium/high)</li>
+                <li>Ratings from 3.0 to 5.0</li>
+            </ul>
+        </div>
+
+        <h2>📁 Generated Files:</h2>
+
+        <div class="file-info">
+            <div class="file-name">📄 factories_1.xlsx</div>
+            <div>Contains: 25 factories</div>
+            <div>Location: e:\work Companys\ProDev Solution\react test\</div>
+        </div>
+
+        <div class="file-info">
+            <div class="file-name">📄 factories_2.xlsx</div>
+            <div>Contains: 25 factories</div>
+            <div>Location: e:\work Companys\ProDev Solution\react test\</div>
+        </div>
+
+        <div class="file-info">
+            <div class="file-name">📄 factories_3.xlsx</div>
+            <div>Contains: 25 factories</div>
+            <div>Location: e:\work Companys\ProDev Solution\react test\</div>
+        </div>
+
+        <div class="instructions">
+            <h3>📋 How to Import These Files:</h3>
+            <div class="step">1. Go to <a href="http://localhost:5173" target="_blank">Factory Matcher App</a></div>
+            <div class="step">2. Click on "Choose Excel Files" button</div>
+            <div class="step">3. Select all 3 files (factories_1.xlsx, factories_2.xlsx, factories_3.xlsx)</div>
+            <div class="step">4. Click "Import Factories" button</div>
+            <div class="step">5. Wait for import to complete (should show 75 factories imported)</div>
+            <div class="step">6. Navigate to "Search" tab to start matching!</div>
+        </div>
+
+        <h2>📊 Sample Data Includes:</h2>
+        <ul>
+            <li><strong>Industries:</strong> Plastic, Textile, Metal, Food, Electronics, Automotive, Pharmaceutical,
+                Chemical</li>
+            <li><strong>Cities:</strong> Cairo, Alexandria, Giza, Shubra El-Kheima, Port Said, Suez, Luxor, Aswan,
+                Mansoura, Tanta</li>
+            <li><strong>Price Levels:</strong> Low, Medium, High (randomly distributed)</li>
+            <li><strong>Capacities:</strong> Range from 100 to 1600 units</li>
+            <li><strong>Ratings:</strong> Between 3.0 and 5.0 stars</li>
+        </ul>
+
+        <h2>🧪 Testing Scenarios:</h2>
+        <div class="file-info">
+            <strong>Scenario 1: Perfect Match</strong>
+            <div>Try searching for: Industry=Plastic, City=Cairo, Capacity=500, Budget=medium</div>
+        </div>
+
+        <div class="file-info">
+            <strong>Scenario 2: Partial Match</strong>
+            <div>Try searching for: Industry=Electronics, City=Alexandria, Capacity=1000, Budget=high</div>
+        </div>
+
+        <div class="file-info">
+            <strong>Scenario 3: Low Capacity</strong>
+            <div>Try searching for: Industry=Food, City=Giza, Capacity=200, Budget=low</div>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="http://localhost:5173" target="_blank" style="
+                display: inline-block;
+                background: #667eea;
+                color: white;
+                padding: 15px 30px;
+                border-radius: 8px;
+                font-size: 18px;
+                text-decoration: none;
+            ">🚀 Open Factory Matcher App</a>
+        </div>
+    </div>
+</body>
+
+</html>
